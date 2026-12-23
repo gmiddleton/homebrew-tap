@@ -1,6 +1,6 @@
 cask "db-napkin" do
-  version "2.11.4"
-  sha256 "1828b27cefeef7b8b9ed666abe64607ba8b27da5288743aa736739e981ef920a"
+  version "2.11.5"
+  sha256 "67c12c6845b51a3014257a422b9e56cbbebb28ae4424108d73879ab341450820"
 
   url "https://github.com/gmiddleton/db-napkin/releases/download/v#{version}/DB-Napkin.dmg"
   name "DB Napkin"

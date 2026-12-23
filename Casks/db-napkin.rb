@@ -8,7 +8,7 @@ cask "db-napkin" do
   homepage "https://github.com/gmiddleton/db-napkin"
 
   auto_updates true
-  depends_on macos: :big_sur
+  depends_on :macos
 
   app "DB Napkin.app"
 

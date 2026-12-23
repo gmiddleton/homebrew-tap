@@ -8,7 +8,7 @@ cask "photo-dater" do
   homepage "https://github.com/gmiddleton/photo-dater"
 
   auto_updates true
-  depends_on macos: :big_sur
+  depends_on :macos
 
   app "Photo Dater.app"
 
